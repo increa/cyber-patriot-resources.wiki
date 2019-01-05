@@ -1,1 +1,1 @@
-Welcome to the cyber-patriot-resources wiki!
+Welcome to the wiki!
